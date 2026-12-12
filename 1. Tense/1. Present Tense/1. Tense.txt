@@ -1,0 +1,580 @@
+যে Tense দিয়ে বর্তমান সময়ের (Present time) কাজ, অভ্যাস, অবস্থা বা চলমান ঘটনাকে বোঝানো হয়, তাকে Present Tense বলে।
+
+সহজ কথায়, ঘড়ির কাঁটায় বা সময়ের রেখায় এখনকার (বর্তমানের) সাথে সম্পর্কিত কথা বলতে যে ভার্বের রূপ ও কাঠামো ব্যবহৃত হয়, সেটিই Present Tense।
+
+
+Present Tense:
+
+• Present Indefinite (Simple Present) Tense
+• Present Continuous Tense
+• Present Perfect Tense
+• Present Perfect Continuous Tense
+
+
+
+
+• Present Indefinite (Simple Present) Tense
+
+Present Indefinite এবং Present Simple—এই দুটি একই Tense-এর দুটি নাম।
+
+বাংলাদেশে বা প্রচলিত অনেক গ্রামার বই/কোর্সে একে Present Indefinite বলা হয়, 
+
+আর আধুনিক ইংরেজি গ্রামার ও আন্তর্জাতিক রিসোর্সে একে Present Simple বলা হয়।
+
+"Indefinite" নামটি কেন এসেছে?
+
+"Indefinite" মানে হলো "অনির্দিষ্ট"—অর্থাৎ কাজটি কতক্ষণ ধরে চলছে বা ঠিক কোন মুহূর্তে শেষ হবে,
+সেটার কোনো নির্দিষ্ট সীমা এখানে টানা হয় না। বরং কাজটি সাধারণভাবে, অভ্যাসগতভাবে বা চিরন্তন সত্য হিসেবে ঘটে—এটাই বোঝানো হয়।
+
+
+যে Tense দিয়ে সাধারণ সত্য, নিয়মিত অভ্যাস, রুটিন বা বর্তমান সময়ের সাধারণ অবস্থা/তথ্য বোঝানো হয়,
+তাকে Present Indefinite Tense (বা Simple Present Tense) বলে।
+
+
+
+
+১. Present Indefinite (Simple Present) Tense কী / কাকে বলে?
+যে কাজ সাধারণত বা নিয়মিত হয়, অভ্যাস/রুটিন, বা বর্তমানের সাধারণ সত্য/তথ্য বোঝায়, তাকে Present Indefinite Tense বলে।
+
+সহজ কথায়: "আমি করি / সে করে / তারা যায় / এটা কাজ করে"—এমন সাধারণ কথা বলতেই এই Tense লাগে।
+
+২. Structure (বাক্য সাজানোর ছাঁচ)
+
+হ্যাঁ: Subject + Verb (base / s/es) + বাকি অংশ
+
+না: Subject + don't / doesn't + Verb (base) + বাকি অংশ
+
+প্রশ্ন: Do / Does + Subject + Verb (base) + বাকি অংশ?
+
+৩. s বা es কখন আর কেন বসে?
+কখন বসে: Subject যদি একজন বা একটি হয় (he, she, it, বা কোনো একবচন নাম/জিনিস যেমন the server, a student),
+আর বাক্যটা হ্যাঁ-বোধক হয়—তখন Verb-এর শেষে s বা es বসে।
+
+I, we, you, they বা একাধিক হলে: s বা es বসে না; মূল Verb (work, go, check) বসে।
+
+don't / doesn't বা Do / Does থাকলে: Verb-এ আর s/es বসে না—মূল Verb বসে (He doesn't work, Does he work?)।
+
+কেন বসে: এটা ইংরেজি ভাষার নিজস্ব নিয়ম (একবচন he/she/it-এর সাথে ক্রিয়ার রূপ আলাদা দেখাতে)। 
+এর পেছনে কোনো জটিল লজিক নেই—শুধু হ্যাঁ-বোধক he/she/it দেখলেই s/es লাগাবেন, এটাই নিয়ম।
+
+৪. কথা বলার জন্য যেটুকু জানলেই চলবে
+নিজের কথা বা সাধারণ কাজের কথা:
+
+"I work every day." (আমি প্রতিদিন কাজ করি।)
+
+"I don't play games." (আমি গেম খেলি না।)
+
+অন্য কারও (একবচন) কাজের কথা:
+
+"He checks the code." (সে কোড চেক করে।)
+
+"She doesn't know this." (সে এটা জানে না।)
+
+প্রশ্ন করতে:
+
+"Do you understand?" (তুমি কি বুঝেছ/বুঝতে পারছ?)
+
+"Does it work?" (এটা কি কাজ করে?)
+
+
+
+
+Structure (বাক্য সাজানোর ছাঁচ)
+
+হ্যাঁ: Subject + Verb (base / s/es) + বাকি অংশ
+
+না: Subject + don't / doesn't + Verb (base) + বাকি অংশ
+
+প্রশ্ন: Do / Does + Subject + Verb (base) + বাকি অংশ?
+
+
+১. হ্যাঁ-বোধক (Affirmative)
+
+ছাঁচ: Subject + Verb (base / s/es) + বাকি অংশ
+
+কাজ: কোনো কিছু হয়, ঘটে বা করা হয়—এমন সাধারণ কথা বলতে।
+
+সাজানোর ক্রম: প্রথমে কর্তা (Subject), তারপর কাজ (Verb), শেষে বাড়তি কথা (বাকি অংশ)।
+
+উদাহরণ:
+
+I + practice + every night. — "I practice every night." (আমি প্রতি রাতে প্র্যাকটিস করি।)
+
+He + checks + the code. — "He checks the code." (সে কোড চেক করে।)
+
+
+
+২. না-বোধক (Negative)
+
+ছাঁচ: Subject + don't / doesn't + Verb (base) + বাকি অংশ
+
+কাজ: কোনো কাজ হয় না বা করা হয় না—তা বলতে।
+
+সাজানোর ক্রম: Subject-এর ঠিক পরেই don't বা doesn't বসে, তারপর মূল Verb (base রূপে), শেষে বাকি অংশ।
+
+উদাহরণ:
+
+I + don't + play + games. — "I don't play games." (আমি গেম খেলি না।)
+
+She + doesn't + eat + junk food. — "She doesn't eat junk food." (সে জাঙ্ক ফুড খায় না।)
+
+
+
+৩. প্রশ্নবোধক (Question)
+
+ছাঁচ: Do / Does + Subject + Verb (base) + বাকি অংশ?
+
+কাজ: কাউকে "হ্যাঁ বা না"-তে উত্তর দেওয়ার মতো প্রশ্ন করতে।
+
+সাজানোর ক্রম: বাক্যের শুরুতেই Do বা Does চলে আসে, তারপর Subject, তারপর মূল Verb (base রূপে), শেষে বাকি অংশ ও প্রশ্নবোধক চিহ্ন (?)।
+
+উদাহরণ:
+
+Do + you + understand + this? — "Do you understand this?" (তুমি কি এটা বোঝো?)
+
+Does + it + work + properly? — "Does it work properly?" (এটা কি ঠিকভাবে কাজ করে?)
+
+
+১. I, He, She, They — কার সাথে s বা es বসে?
+
+শুধু হ্যাঁ-বোধক বাক্যে s বা es বসে:
+
+I — s বা es বসে না। (I work, I go)
+
+They — s বা es বসে না। (They work, They go)
+
+He — s বা es বসে। (He works, He goes)
+
+She — s বা es বসে। (She works, She goes)
+
+(সহজ কথা: He আর She থাকলে হ্যাঁ-বোধক বাক্যে s/es দেবেন; I আর They থাকলে দেবেন না।)
+
+২. don't আর doesn't — কখন কোনটা?
+
+না-বোধক বাক্যে (কোনো কাজ "না" বোঝাতে):
+
+don't বসে I এবং They-এর সাথে।
+
+"I don't play." (আমি খেলি না।)
+
+"They don't go." (তারা যায় না।)
+
+doesn't বসে He এবং She-এর সাথে।
+
+"He doesn't play." (সে খেলে না।)
+
+"She doesn't go." (সে যায় না।)
+
+
+৩. base কী?
+
+base হলো ভার্বের একদম মূল / আসল চেহারা—যার সাথে কোনো বাড়তি s, es, ed, বা ing যুক্ত নেই।
+
+work = base (works হলো s যুক্ত রূপ)
+
+go = base (goes হলো es যুক্ত রূপ)
+
+play = base (playing বা played নয়)
+
+সবচেয়ে বড় সূত্র: বাক্যে don't বা doesn't এলেই মূল ভার্ব সবসময় base রূপে থাকে।
+
+যেমন: "He doesn't work." (works হবে না, work হবে।)
+
+
+
+৪. এক নজরে মনে রাখার ছক
+
+১. I: হ্যাঁ-বোধকে ভার্ব work (s/es নেই) -- না-বোধকে don't + মূল ভার্ব work (base)।
+
+২. They: হ্যাঁ-বোধকে ভার্ব work (s/es নেই) -- না-বোধকে don't + মূল ভার্ব work (base)।
+
+৩. He: হ্যাঁ-বোধকে ভার্ব works (s/es আছে) -- না-বোধকে doesn't + মূল ভার্ব work (base)।
+
+৪. She: হ্যাঁ-বোধকে ভার্ব works (s/es আছে) --- না-বোধকে doesn't + মূল ভার্ব work (base)।
+
+
+
+
+
+Base ভার্ব (Base Verb) বলতে কোনো ভার্বের একদম মূল ও আসল রূপ-কে বোঝায়। এতে কোনো বাড়তি অংশ যেমন -s, -es, -ed, বা -ing যুক্ত করা থাকে না।
+
+সহজ কথায়, ভার্বের যে "কাঁচা বা আসল চেহারা" দিয়ে আপনি শুরু করেন, সেটাই base ভার্ব।
+
+১. কীভাবে চিনবেন কোনটি Base ভার্ব?
+কোনো ভার্বের আগে to বসালে যে শব্দটি থাকে (যেমন to work, to go, to check), তার ওই মূল অংশটিই (work, go, check) হলো base ভার্ব।
+
+
+
+
+
+
+
+
+কেন হ্যাঁ-তে s/es, না-তে don't / doesn't, আর প্রশ্নে Do / Does বসে?
+একদম সহজ লজিক ধরুন:
+
+হ্যাঁ-বোধক বাক্যে (s/es):
+Subject যদি he, she, it বা singular হয়, তবে হ্যাঁ-বোধক বাক্যে ভার্বের শেষে s বা es বসে। I, we, you, they বা plural হলে base ভার্ব বসে।
+
+
+না-বোধক বাক্যে (don't / doesn't):
+"না" বোঝাতে একটি সাহায্যকারী ভার্ব লাগে (do not / does not, সংক্ষেপে don't / doesn't)। he/she/it বা singular হলে doesn't বসে, 
+আর বাকিদের সাথে don't বসে। এখানে s/es-এর কাজ doesn't নিয়ে নেয়, তাই মূল ভার্ব সবসময় base থাকে।
+
+
+প্রশ্নবোধক বাক্যে (Do / Does):
+"হ্যাঁ বা না"-তে উত্তর চাওয়ার মতো প্রশ্ন করতে হলে সাহায্যকারী ভার্ব (Do বা Does) 
+বাক্যের শুরুতে চলে আসে। he/she/it বা singular হলে শুরুতে Does বসে, বাকিদের শুরুতে Do বসে—আর মূল ভার্ব সবসময় base থাকে।
+
+
+
+১. হ্যাঁ-বোধক (Affirmative): Subject + Verb (base / s/es) + বাকি অংশ — ৮টি উদাহরণ
+
+I + write + code every night. — "I write code every night." (I থাকায় base ভার্ব write, s/es নেই।)
+
+We + check + the logs daily. — "We check the logs daily." (We থাকায় base ভার্ব check, s/es নেই।)
+
+You + learn + fast. — "You learn fast." (You থাকায় base ভার্ব learn, s/es নেই।)
+
+They + work + on weekends. — "They work on weekends." (They থাকায় base ভার্ব work, s/es নেই।)
+
+He + fixes + the bug quickly. — "He fixes the bug quickly." (He singular হওয়ায় fix + es = fixes।)
+
+She + reads + every morning. — "She reads every morning." (She singular হওয়ায় read + s = reads।)
+
+It + runs + smoothly. — "It runs smoothly." (It singular হওয়ায় run + s = runs।)
+
+The server + goes + down at night. — "The server goes down at night." (The server singular হওয়ায় go + es = goes।)
+
+
+
+
+২. না-বোধক (Negative): Subject + don't / doesn't + Verb (base) + বাকি অংশ — ৮টি উদাহরণ
+
+I + don't + play + games. — "I don't play games." (I থাকায় don't + base ভার্ব play।)
+
+We + don't + miss + the class. — "We don't miss the class." (We থাকায় don't + base ভার্ব miss।)
+
+You + don't + need + extra files. — "You don't need extra files." (You থাকায় don't + base ভার্ব need।)
+
+They + don't + use + old tools. — "They don't use old tools." (They থাকায় don't + base ভার্ব use।)
+
+He + doesn't + waste + time. — "He doesn't waste time." (He থাকায় doesn't + base ভার্ব waste, wastes নয়।)
+
+She + doesn't + like + noise. — "She doesn't like noise." (She থাকায় doesn't + base ভার্ব like, likes নয়।)
+
+It + doesn't + show + any error. — "It doesn't show any error." (It থাকায় doesn't + base ভার্ব show, shows নয়।)
+
+The system + doesn't + block + valid requests. — "The system doesn't block valid requests." (The system singular হওয়ায় doesn't + base ভার্ব block।)
+
+
+
+
+
+৩. প্রশ্নবোধক (Question): Do / Does + Subject + Verb (base) + বাকি অংশ? — ৮টি উদাহরণ
+
+Do + I + have + access to this? — "Do I have access to this?" (প্রশ্ন করতে শুরুতে Do + Subject I + base ভার্ব have।)
+
+Do + we + push + the code today? — "Do we push the code today?" (প্রশ্ন করতে শুরুতে Do + Subject we + base ভার্ব push।)
+
+Do + you + understand + this part? — "Do you understand this part?" (প্রশ্ন করতে শুরুতে Do + Subject you + base ভার্ব understand।)
+
+Do + they + test + every feature? — "Do they test every feature?" (প্রশ্ন করতে শুরুতে Do + Subject they + base ভার্ব test।)
+
+Does + he + check + the output? — "Does he check the output?" (he থাকায় শুরুতে Does + base ভার্ব check, checks নয়।)
+
+Does + she + write + clean code? — "Does she write clean code?" (she থাকায় শুরুতে Does + base ভার্ব write, writes নয়।)
+
+Does + it + work + on mobile? — "Does it work on mobile?" (it থাকায় শুরুতে Does + base ভার্ব work, works নয়।)
+
+Does + the script + run + automatically? — "Does the script run automatically?" (the script singular হওয়ায় শুরুতে Does + base ভার্ব run।)
+
+
+
+
+
+
+
+
+১. রোজকার কাজের ভার্ব (Action Verbs)
+
+work — কাজ করা (he/she/it: works) — "I work every day."
+
+check — চেক করা / দেখা (he/she/it: checks) — "He checks the logs."
+
+write — লেখা (he/she/it: writes) — "She writes notes."
+
+read — পড়া (he/she/it: reads) — "They read daily."
+
+go — যাওয়া (he/she/it: goes) — "We go there often."
+
+come — আসা (he/she/it: comes) — "He comes on time."
+
+make — তৈরি করা / বানানো (he/she/it: makes) — "I make a plan."
+
+fix — ঠিক করা / সমাধান করা (he/she/it: fixes) — "She fixes the error."
+
+use — ব্যবহার করা (he/she/it: uses) — "I use Python."
+
+run — চালানো / চলা (he/she/it: runs) — "The script runs fast."
+
+test — পরীক্ষা করা / যাচাই করা (he/she/it: tests) — "We test the feature."
+
+learn — শেখা (he/she/it: learns) — "You learn quickly."
+
+practice — অনুশীলন করা / প্র্যাকটিস করা (he/she/it: practices) — "I practice at night."
+
+start — শুরু করা / শুরু হওয়া (he/she/it: starts) — "The class starts at 11."
+
+finish — শেষ করা / শেষ হওয়া (he/she/it: finishes) — "He finishes early."
+
+need — প্রয়োজন হওয়া / লাগা (he/she/it: needs) — "It needs a fix."
+
+want — চাওয়া (he/she/it: wants) — "She wants a clear answer."
+
+know — জানা / চেনা (he/she/it: knows) — "I know the rule."
+
+understand — বোঝা (he/she/it: understands) — "Do you understand this?"
+
+play — খেলা করা (he/she/it: plays) — "I don't play games."
+
+
+
+
+
+
+২. অভ্যাস ও সময় বোঝানোর শব্দ (Time & Habit Words)
+
+every day — প্রতিদিন — "I study every day."
+
+every night — প্রতি রাতে — "I practice every night."
+
+always — সবসময় — "He always arrives early."
+
+usually — সাধারণত / সচরাচর — "I usually start at 11 AM."
+
+often — প্রায়ই / ঘন ঘন — "They often update it."
+
+sometimes — মাঝে মাঝে — "She sometimes works late."
+
+never — কখনো না — "I never skip logic practice."
+
+daily — দৈনিক / রোজ — "We check this daily."
+
+
+
+
+৩. সাধারণ নাউন বা কাজের শব্দ (Helpful Nouns)
+
+task — কাজ / নির্ধারিত কাজ — "I finish my task."
+
+code — কোড — "He writes clean code."
+
+log — লগ / কাজের বা সিস্টেমের রেকর্ড — "We check the logs."
+
+issue — সমস্যা / বিষয় — "It has no issue."
+
+rule — নিয়ম — "You follow the rule."
+
+time — সময় — "It takes time."
+
+
+
+
+একদম একইভাবে আরও নতুন শব্দের লিস্ট দিচ্ছি, আর প্রতিটি শব্দের সাথে হ্যাঁ (Affirmative), 
+
+না (don't / doesn't), আর প্রশ্ন (Do / Does)—তিনটিরই উদাহরণ রাখা হলো যাতে শব্দের মানে আর বাক্যে বসানোর নিয়ম একসাথে পরিষ্কার হয়ে যায়।
+
+
+১. ask — জিজ্ঞাসা করা / জানতে চাওয়া
+হ্যাঁ: "I ask clear questions." — আমি পরিষ্কার প্রশ্ন করি। (I থাকায় base ভার্ব ask)
+
+না: "He doesn't ask silly questions." — সে অকারণ প্রশ্ন করে না। (He + doesn't + base ভার্ব ask)
+
+প্রশ্ন: "Do you ask when something is unclear?" — কিছু অস্পষ্ট থাকলে তুমি কি জিজ্ঞাসা করো? (Do + you + base ভার্ব ask)
+
+
+
+২. answer — উত্তর দেওয়া / জবাব দেওয়া
+
+হ্যাঁ: "She answers quickly." — সে দ্রুত উত্তর দেয়। (She singular হওয়ায় answers)
+
+না: "They don't answer late." — তারা দেরিতে উত্তর দেয় না। (They + don't + base ভার্ব answer)
+
+প্রশ্ন: "Does she answer every message?" — সে কি প্রতিটি মেসেজের উত্তর দেয়? (Does + she + base ভার্ব answer)
+
+৩. send — পাঠানো
+
+হ্যাঁ: "We send the update daily." — আমরা প্রতিদিন আপডেট পাঠাই। (We থাকায় base ভার্ব send)
+
+না: "I don't send files without checking." — চেক না করে আমি ফাইল পাঠাই না। (I + don't + base ভার্ব send)
+
+প্রশ্ন: "Do they send the report on time?" — তারা কি সময়মতো রিপোর্ট পাঠায়? (Do + they + base ভার্ব send)
+
+
+৪. receive — পাওয়া / গ্রহণ করা
+
+হ্যাঁ: "He receives alerts right away." — সে সাথে সাথে অ্যালার্ট পায়। (He singular হওয়ায় receives)
+
+না: "We don't receive spam here." — আমরা এখানে স্প্যাম পাই না। (We + don't + base ভার্ব receive)
+
+প্রশ্ন: "Does he receive the email?" — সে কি ইমেইলটি পায়? (Does + he + base ভার্ব receive)
+
+
+৫. open — খোলা / চালু করা
+
+হ্যাঁ: "I open my editor at 11 AM." — আমি সকাল ১১টায় এডিটর খুলি। (I থাকায় base ভার্ব open)
+
+না: "It doesn't open on old browsers." — পুরনো ব্রাউজারে এটা খোলে না। (It + doesn't + base ভার্ব open)
+
+প্রশ্ন: "Do you open the terminal daily?" — তুমি কি প্রতিদিন টার্মিনাল খোলো? (Do + you + base ভার্ব open)
+
+
+৬. close — বন্ধ করা
+
+হ্যাঁ: "She closes all tabs at night." — সে রাতে সব ট্যাব বন্ধ করে। (She singular হওয়ায় closes)
+
+না: "They don't close the session early." — তারা সেশন আগেভাগে বন্ধ করে না। (They + don't + base ভার্ব close)
+
+প্রশ্ন: "Does she close the app after work?" — কাজের পর সে কি অ্যাপ বন্ধ করে? (Does + she + base ভার্ব close)
+
+৭. build — তৈরি করা / গড়ে তোলা
+
+হ্যাঁ: "I build small tools step by step." — আমি ধাপে ধাপে ছোট টুল তৈরি করি। (I থাকায় base ভার্ব build)
+
+না: "He doesn't build large apps in one day." — সে এক দিনে বড় অ্যাপ তৈরি করে না। (He + doesn't + base ভার্ব build)
+
+প্রশ্ন: "Do you build things from scratch?" — তুমি কি একদম শুরু থেকে জিনিস তৈরি করো? (Do + you + base ভার্ব build)
+
+৮. save — সেভ করা / সংরক্ষণ করা
+হ্যাঁ: "We save our notes regularly." — আমরা নিয়মিত আমাদের নোট সেভ করি। (We থাকায় base ভার্ব save)
+
+না: "I don't save passwords in plain text." — আমি সাধারণ টেক্সটে পাসওয়ার্ড সেভ করি না। (I + don't + base ভার্ব save)
+
+প্রশ্ন: "Does the system save progress automatically?" — সিস্টেম কি নিজে থেকেই অগ্রগতি সেভ করে? (Does + the system + base ভার্ব save)
+
+ছোট মনে রাখার চেক
+
+he / she / it বা একবচন হলে: হ্যাঁ-তে s/es, না-তে doesn't + base, প্রশ্নে Does + base।
+
+I / we / you / they বা বহুবচন হলে: হ্যাঁ-তে base, না-তে don't + base, প্রশ্নে Do + base।
+
+
+
+
+
+Present Indefinite (Simple Present)-এর সেই ৪টি অতিরিক্ত অংশ (am / is / are, WH- প্রশ্ন, have / has, আর Short Answers)
+নিচে লিস্ট আকারে সাজিয়ে দিলাম। প্রতিটি বাক্যের সাথে কী বসেছে এবং কেন বসেছে—তা সহজ করে রাখা হলো।
+
+
+১. be ভার্ব (am, is, are) — অবস্থা, পরিচয় বা তথ্য বোঝাতে
+
+হ্যাঁ: "I am ready." (আমি প্রস্তুত।) — I-এর সাথে am বসে; এখানে কাজের ভার্ব নেই, অবস্থা বলা হচ্ছে।
+
+হ্যাঁ: "The server is up." (সার্ভার চালু আছে।) — The server singular হওয়ায় is বসেছে।
+
+হ্যাঁ: "They are busy." (তারা ব্যস্ত।) — They plural হওয়ায় are বসেছে।
+
+না: "I am not (I'm not) free today." (আমি আজ ফ্রি নেই।) — am-এর পরেই not বসে; do/does লাগে না।
+
+না: "It isn't (is not) slow." (এটা স্লো নয়।) — It singular তাই is not (isn't) বসেছে।
+
+না: "We aren't (are not) late." (আমরা দেরি করিনি/দেরিতে নেই।) — We plural তাই are not (aren't) বসেছে।
+
+প্রশ্ন: "Are you sure?" (তুমি কি নিশ্চিত?) — প্রশ্ন করতে you-এর সাথে থাকা Are বাক্যের শুরুতে এসেছে।
+
+প্রশ্ন: "Is it clear?" (এটা কি পরিষ্কার?) — প্রশ্ন করতে it-এর সাথে থাকা Is বাক্যের শুরুতে এসেছে।
+
+১. হ্যাঁ: "I am at my desk." (আমি আমার ডেস্কে আছি।) — I-এর সাথে am বসে; কাজের ভার্ব নেই, অবস্থান বলা হচ্ছে।
+
+২. হ্যাঁ: "The API is fast." (API-টি দ্রুত।) — The API singular হওয়ায় is বসেছে।
+
+৩. হ্যাঁ: "We are ready for the test." (আমরা টেস্টের জন্য প্রস্তুত।) — We plural হওয়ায় are বসেছে।
+
+৪. না: "He isn't here today." (সে আজ এখানে নেই।) — He singular তাই is not বা সংক্ষেপে isn't বসেছে।
+
+৫. না: "They aren't online right now." (তারা এখন অনলাইনে নেই।) — They plural তাই are not বা সংক্ষেপে aren't বসেছে।
+
+৬. প্রশ্ন: "Is the database running?" (ডাটাবেস কি চলছে?) — The database singular হওয়ায় Is বাক্যের শুরুতে এসেছে।
+
+৭. প্রশ্ন: "Are they on the call?" (তারা কি কলে আছে?) — They plural হওয়ায় Are বাক্যের শুরুতে এসেছে।
+
+
+
+
+
+
+২. WH- প্রশ্ন (What, Why, When, Where, How) — নির্দিষ্ট তথ্য জানতে
+
+প্রশ্ন: "What do you do every day?" (তুমি প্রতিদিন কী করো?) — What (কী) জানার পর you থাকায় সাহায্যকারী ভার্ব do আর মূল ভার্ব do বসেছে।
+
+প্রশ্ন: "When does the class start?" (ক্লাস কখন শুরু হয়?) — When (কখন)-এর পর the class singular তাই does বসেছে, আর মূল ভার্ব start base রূপে আছে।
+
+প্রশ্ন: "Why doesn't it run?" (এটা কেন চলে না?) — Why (কেন)-এর পর it singular তাই doesn't বসেছে, আর run base রূপে আছে।
+
+প্রশ্ন: "How does this work?" (এটা কীভাবে কাজ করে?) — How (কীভাবে)-এর পর this singular তাই does বসেছে, আর work base রূপে আছে।
+
+১. প্রশ্ন: "Where do you save your code?" (তুমি তোমার কোড কোথায় সেভ করো?) — Where (কোথায়)-এর পর you থাকায় সাহায্যকারী ভার্ব do আর base ভার্ব save বসেছে।
+
+২. প্রশ্ন: "What does this function return?" (এই ফাংশনটি কী রিটার্ন করে?) — What (কী)-এর পর this function singular তাই does বসেছে, আর base ভার্ব return এসেছে।
+
+৩. প্রশ্ন: "Why don't they use Git?" (তারা কেন Git ব্যবহার করে না?) — Why (কেন)-এর পর they plural তাই don't বসেছে, আর use base রূপে আছে।
+
+৪. প্রশ্ন: "How does she debug so fast?" (সে এত দ্রুত কীভাবে ডিবাগ করে?) — How (কীভাবে)-এর পর she singular তাই does বসেছে, আর debug base রূপে আছে।
+
+৫. প্রশ্ন: "When do we start the review?" (আমরা রিভিউ কখন শুরু করি?) — When (কখন)-এর পর we থাকায় do আর base ভার্ব start বসেছে।
+
+
+
+
+
+
+৩. have বনাম has — কারও কাছে কিছু থাকা বা কাজ/সমস্যা থাকা বোঝাতে
+
+হ্যাঁ: "I have a task today." (আজ আমার একটি কাজ আছে।) — I থাকায় have বসেছে।
+
+না: "We don't have extra time." (আমাদের বাড়তি সময় নেই।) — We থাকায় don't + মূল রূপ have বসেছে।
+
+প্রশ্ন: "Do you have a note?" (তোমার কাছে কি একটি নোট আছে?) — you থাকায় শুরুতে Do + মূল রূপ have বসেছে।
+
+হ্যাঁ: "He has a good point." (তার একটি ভালো যুক্তি আছে।) — He singular হওয়ায় have-এর বদলে has বসেছে।
+
+না: "It doesn't have an error." (এতে কোনো এরর নেই।) — It singular হওয়ায় doesn't + মূল রূপ have বসেছে।
+
+প্রশ্ন: "Does she have access?" (তার কি অ্যাক্সেস আছে?) — she singular হওয়ায় শুরুতে Does + মূল রূপ have বসেছে।
+
+১. হ্যাঁ: "I have a clear plan." (আমার একটি পরিষ্কার পরিকল্পনা আছে।) — I থাকায় have বসেছে।
+
+২. হ্যাঁ: "They have enough time." (তাদের যথেষ্ট সময় আছে।) — They plural হওয়ায় have বসেছে।
+
+৩. না: "I don't have any doubt." (আমার কোনো সন্দেহ নেই।) — I থাকায় don't আর মূল রূপ have বসেছে।
+
+৪. প্রশ্ন: "Do we have a backup?" (আমাদের কি একটি ব্যাকআপ আছে?) — we থাকায় শুরুতে Do আর base রূপ have বসেছে।
+
+৫. হ্যাঁ: "She has a new laptop." (তার একটি নতুন ল্যাপটপ আছে।) — She singular হওয়ায় have-এর বদলে has বসেছে।
+
+৬. না: "He doesn't have admin access." (তার অ্যাডমিন অ্যাক্সেস নেই।) — He singular হওয়ায় doesn't আর base রূপ have বসেছে।
+
+৭. প্রশ্ন: "Does this device have Wi-Fi?" (এই ডিভাইসে কি Wi-Fi আছে?) — this device singular হওয়ায় শুরুতে Does আর base রূপ have বসেছে।
+
+
+
+
+
+৪. Short Answers — পুরো বাক্য না বলে সংক্ষিপ্ত উত্তর দিতে
+
+১. প্রশ্ন ও হ্যাঁ উত্তর: "Do you check logs daily?" — "Yes, I do." (হ্যাঁ, করি।) — প্রশ্ন যে Do দিয়ে করা হয়েছিল, I-এর সাথে সেই do দিয়েই সংক্ষিপ্ত উত্তর শেষ করা হয়েছে।
+
+২. প্রশ্ন ও না উত্তর: "Do you check logs daily?" — "No, I don't." (না, করি না।) — I-এর না-বোধক সংক্ষিপ্ত রূপ don't বসেছে।
+
+৩. প্রশ্ন ও হ্যাঁ উত্তর: "Does he fix bugs fast?" — "Yes, he does." (হ্যাঁ, করে।) — he singular হওয়ায় does দিয়ে সংক্ষিপ্ত উত্তর হয়েছে।
+
+৪. প্রশ্ন ও না উত্তর: "Does he fix bugs fast?" — "No, he doesn't." (না, করে না।) — he singular হওয়ায় doesn't দিয়ে সংক্ষিপ্ত উত্তর হয়েছে।
+
+১. প্রশ্ন ও হ্যাঁ উত্তর: "Do they push code daily?" — "Yes, they do." (হ্যাঁ, করে।) — প্রশ্ন Do দিয়ে শুরু হয়েছে, আর they plural হওয়ায় উত্তরে do বসেছে।
+
+২. প্রশ্ন ও না উত্তর: "Do they push code daily?" — "No, they don't." (না, করে না।) — they-এর না-বোধক সংক্ষিপ্ত রূপ don't বসেছে।
+
+৩. প্রশ্ন ও হ্যাঁ উত্তর: "Does the script run properly?" — "Yes, it does." (হ্যাঁ, চলে।) — the script-এর বদলে it singular ধরে does বসেছে।
+
+৪. প্রশ্ন ও না উত্তর: "Does the script run properly?" — "No, it doesn't." (না, চলে না।) — it singular হওয়ায় না-বোধক সংক্ষিপ্ত রূপ doesn't বসেছে।
